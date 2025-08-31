@@ -40,7 +40,7 @@ export default function LoginPage() {
         <CardContent>
           <LoginForm />
           <p className="mt-4 text-xs text-muted-foreground">
-            Demo Credentials: <span className="font-medium">admin@webxlerner.com</span> / <span className="font-medium">webxadmin123</span>
+            Demo Credentials: <span className="font-medium">Admin@webxlerner.com</span> / <span className="font-medium">webxadmin123</span>
           </p>
         </CardContent>
       </Card>
